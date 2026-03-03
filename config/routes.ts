@@ -58,8 +58,14 @@
         icon: 'QuestionOutlined', // Icon dấu hỏi cho hợp trò chơi đoán số
         component: './Bai1',
     },
+    {
+        path: '/bai-2',
+        name: 'Bài 2: Quản Lý Học Tập',
+        icon: 'BookOutlined',     // Icon quyển sách cho quản lý học tập
+        component: './Bai2',
+    },
     // -------------------------
-
+    
     // DANH MUC HE THONG
     {
         path: '/notification',
