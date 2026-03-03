@@ -51,6 +51,15 @@
         component: './TodoList',
     },
 
+    // --- BÀI THỰC HÀNH 01 ---
+    {
+        path: '/bai-1',
+        name: 'Bài 1: Đoán Số',
+        icon: 'QuestionOutlined', // Icon dấu hỏi cho hợp trò chơi đoán số
+        component: './Bai1',
+    },
+    // -------------------------
+
     // DANH MUC HE THONG
     {
         path: '/notification',
