@@ -65,6 +65,17 @@
         component: './Bai2',
     },
     // -------------------------
+
+    {
+    path: '/bt2-bai1',
+    name: 'BT2 - Oẳn Tù Tì',
+    component: './BT2_Bai1',
+    },
+    {
+    path: '/bt2-bai2',
+    name: 'BT2 - Ngân hàng câu hỏi',
+    component: './BT2_Bai2',
+    },
     
     // DANH MUC HE THONG
     {
