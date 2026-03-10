@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { message } from 'antd'; // Chỉ giữ lại message để báo kết quả cho nhanh
+import { message } from 'antd'; 
 
 const choices = [
   { id: 'keo', name: 'Kéo', emoji: '✌️' },
@@ -38,7 +38,6 @@ const OanTuTi: React.FC = () => {
     setHistory([{ player: playerObj?.name, computer: computerSelection.name, result: gameResult }, ...history]);
   };
 
-  // Hàm xóa lịch sử đây ní
   const clearHistory = () => {
     setHistory([]);
     message.warning('Đã xóa toàn bộ lịch sử ván đấu!');
