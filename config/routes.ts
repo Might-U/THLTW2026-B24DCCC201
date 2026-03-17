@@ -76,6 +76,13 @@
     name: 'BT2 - Ngân hàng câu hỏi',
     component: './BT2_Bai2',
     },
+
+    {
+    path: '/th03-booking',
+    name: 'TH03 - Đặt Lịch Hẹn', // Tên hiện trên Menu
+    icon: 'calendar',
+    component: './TH03_Booking/index', // Đường dẫn tới file index.tsx
+    },
     
     // DANH MUC HE THONG
     {
