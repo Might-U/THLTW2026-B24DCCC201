@@ -31,7 +31,6 @@ const NganHangCauHoi = () => {
     localStorage.setItem('ngan_hang_data_bt2', JSON.stringify(newData));
   };
 
-  // Xu ly luu cau hoi moi vao ngan hang
   const onAddQuestion = (e: any) => {
     e.preventDefault();
     const form = new FormData(e.target);
@@ -56,7 +55,6 @@ const NganHangCauHoi = () => {
     message.success('Da luu cau hoi thanh cong!');
   };
 
-  // Logic tao de thi tu dong dua tren cau truc
   const onGenerateExam = (e: any) => {
     e.preventDefault();
     const form = new FormData(e.target);

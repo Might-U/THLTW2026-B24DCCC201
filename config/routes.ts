@@ -3,125 +3,45 @@
         path: '/user',
         layout: false,
         routes: [
-            {
-                path: '/user/login',
-                layout: false,
-                name: 'login',
-                component: './user/Login',
-            },
-            {
-                path: '/user',
-                redirect: '/user/login',
-            },
+            { path: '/user/login', layout: false, name: 'login', component: './user/Login' },
+            { path: '/user', redirect: '/user/login' },
         ],
     },
-
-    ///////////////////////////////////
-    // DEFAULT MENU
     {
         path: '/dashboard',
-        name: 'Dashboard',
+        name: 'Trang chủ',
         component: './TrangChu',
         icon: 'HomeOutlined',
     },
-    // --- ĐÂY LÀ ĐOẠN MÌNH THÊM VÀO ---
     {
-        path: '/products',
-        name: 'Quản lý sản phẩm',
-        icon: 'ShopOutlined',
-        component: './products',
-    },
-    // --------------------------------
-    {
-        path: '/gioi-thieu',
-        name: 'About',
-        component: './TienIch/GioiThieu',
-        hideInMenu: true,
-    },
-    {
-        path: '/random-user',
-        name: 'RandomUser',
-        component: './RandomUser',
-        icon: 'ArrowsAltOutlined',
-    },
-    {
-        path: '/todo-list',
-        name: 'TodoList',
-        icon: 'OrderedListOutlined',
-        component: './TodoList',
-    },
-
-    // --- BÀI THỰC HÀNH 01 ---
-    {
-        path: '/bai-1',
-        name: 'Bài 1: Đoán Số',
-        icon: 'QuestionOutlined', // Icon dấu hỏi cho hợp trò chơi đoán số
-        component: './Bai1',
-    },
-    {
-        path: '/bai-2',
-        name: 'Bài 2: Quản Lý Học Tập',
-        icon: 'BookOutlined',     // Icon quyển sách cho quản lý học tập
-        component: './Bai2',
-    },
-    // -------------------------
-
-    {
-    path: '/bt2-bai1',
-    name: 'BT2 - Oẳn Tù Tì',
-    component: './BT2_Bai1',
-    },
-    {
-    path: '/bt2-bai2',
-    name: 'BT2 - Ngân hàng câu hỏi',
-    component: './BT2_Bai2',
-    },
-
-    {
-    path: '/th03-booking',
-    name: 'TH03 - Đặt Lịch Hẹn', // Tên hiện trên Menu
-    icon: 'calendar',
-    component: './TH03_Booking/index', // Đường dẫn tới file index.tsx
-    },
-    
-    // DANH MUC HE THONG
-    {
-        path: '/notification',
+        path: '/bai-thuc-hanh',
+        name: 'Bài Thực Hành',
+        icon: 'ExperimentOutlined',
         routes: [
             {
-                path: './subscribe',
-                exact: true,
-                component: './ThongBao/Subscribe',
+                path: '/bai-thuc-hanh/th01',
+                name: 'TH01 - Cơ bản',
+                icon: 'EditOutlined',
+              
+                routes: [
+                    { path: '/bai-thuc-hanh/th01/doan-so', name: 'Đoán Số', component: './Bai1' },
+                    { path: '/bai-thuc-hanh/th01/quan-ly-hoc-tap', name: 'Quản Lý Học Tập', component: './Bai2' },
+                ]
             },
             {
-                path: './check',
-                exact: true,
-                component: './ThongBao/Check',
+                path: '/bai-thuc-hanh/th02',
+                name: 'TH02 - Logic & Games',
+                icon: 'TrophyOutlined',
+                routes: [
+                    { path: '/bai-thuc-hanh/th02/oan-tu-ti', name: 'Oẳn Tù Tì', component: './BT2_Bai1' },
+                    { path: '/bai-thuc-hanh/th02/ngan-hang-cau-hoi', name: 'Ngân hàng câu hỏi', component: './BT2_Bai2' },
+                ]
             },
-            {
-                path: './',
-                exact: true,
-                component: './ThongBao/NotifOneSignal',
-            },
-        ],
-        layout: false,
-        hideInMenu: true,
+            { path: '/bai-thuc-hanh/th03', name: 'TH03 - Đặt Lịch Hẹn', icon: 'CalendarOutlined', component: './TH03_Booking/index' },
+            { path: '/bai-thuc-hanh/th04', name: 'TH04 - Quản lý Văn bằng', icon: 'SolutionOutlined', component: './TH04_VanBang/index' },
+        ]
     },
-    {
-        path: '/',
-        redirect: '/dashboard', // Chỉnh lại để khi vào trang chủ nó nhảy vào Dashboard luôn
-    },
-    {
-        path: '/403',
-        component: './exception/403/403Page',
-        layout: false,
-    },
-    {
-        path: '/hold-on',
-        component: './exception/DangCapNhat',
-        layout: false,
-    },
-    {
-        component: './exception/404',
-    },
+    { path: '/products', name: 'Quản lý sản phẩm', icon: 'ShopOutlined', component: './products' },
+    { path: '/', redirect: '/dashboard' },
+    { component: './exception/404' },
 ];

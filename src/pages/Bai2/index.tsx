@@ -11,7 +11,6 @@ const StudyManager = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [form] = Form.useForm();
 
-  // 1. Load data từ LocalStorage khi khởi động
   useEffect(() => {
     const data = localStorage.getItem('study_data');
     if (data) {
@@ -22,7 +21,6 @@ const StudyManager = () => {
     }
   }, []);
 
-  // 2. Hàm lưu dữ liệu vào LocalStorage
   const saveData = (newSubjects: string[], newLogs: any[], newGoals: any[]) => {
     localStorage.setItem('study_data', JSON.stringify({
       subjects: newSubjects,
@@ -31,7 +29,6 @@ const StudyManager = () => {
     }));
   };
 
-  // 3. Xử lý thêm Nhật ký học tập
   const handleAddLog = (values: any) => {
     const newLog = { ...values, id: Date.now() };
     const updatedLogs = [...logs, newLog];
@@ -42,7 +39,6 @@ const StudyManager = () => {
     message.success('Đã thêm tiến độ học tập!');
   };
 
-  // 4. Hàm tính toán trạng thái mục tiêu
   const checkGoalStatus = (subject: string) => {
     const totalTime = logs
       .filter(log => log.subject === subject)
@@ -73,8 +69,7 @@ const StudyManager = () => {
       )
     },
   ];
-  
-  // Hàm thêm môn học mới
+
 const handleAddSubject = (name: string) => {
   if (!name || subjects.includes(name)) {
     message.error('Môn học không hợp lệ hoặc đã tồn tại!');
@@ -85,7 +80,6 @@ const handleAddSubject = (name: string) => {
   saveData(newSubjects, logs, goals);
 };
 
-// Hàm xóa môn học
 const handleDeleteSubject = (name: string) => {
   const newSubjects = subjects.filter(s => s !== name);
   const newLogs = logs.filter(l => l.subject !== name); // Xóa luôn các log liên quan môn đó

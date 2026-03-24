@@ -4,7 +4,6 @@ const SetupTab = ({ data, onUpdate }: any) => {
   const [empForm] = Form.useForm();
   const [svcForm] = Form.useForm();
 
-  // Thêm nhân viên
   const addEmployee = (values: any) => {
     const newEmp = { ...values, id: `EMP-${Date.now()}` };
     onUpdate({ ...data, employees: [...data.employees, newEmp] });
@@ -12,7 +11,6 @@ const SetupTab = ({ data, onUpdate }: any) => {
     message.success('Đã thêm nhân viên');
   };
 
-  // Thêm dịch vụ
   const addService = (values: any) => {
     const newSvc = { ...values, id: `SVC-${Date.now()}` };
     onUpdate({ ...data, services: [...data.services, newSvc] });

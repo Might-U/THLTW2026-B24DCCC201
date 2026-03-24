@@ -8,7 +8,6 @@ import ReportTab from './components/ReportTab';
 const BookingSystem = () => {
   const [data, setData] = useState({ employees: [], services: [], bookings: [] });
 
-  // Load và lưu dữ liệu tập trung tại đây
   useEffect(() => {
     const saved = localStorage.getItem('booking_data_th03');
     if (saved) setData(JSON.parse(saved));
