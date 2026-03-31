@@ -22,7 +22,6 @@
                 path: '/bai-thuc-hanh/th01',
                 name: 'TH01 - Cơ bản',
                 icon: 'EditOutlined',
-              
                 routes: [
                     { path: '/bai-thuc-hanh/th01/doan-so', name: 'Đoán Số', component: './Bai1' },
                     { path: '/bai-thuc-hanh/th01/quan-ly-hoc-tap', name: 'Quản Lý Học Tập', component: './Bai2' },
@@ -39,6 +38,13 @@
             },
             { path: '/bai-thuc-hanh/th03', name: 'TH03 - Đặt Lịch Hẹn', icon: 'CalendarOutlined', component: './TH03_Booking/index' },
             { path: '/bai-thuc-hanh/th04', name: 'TH04 - Quản lý Văn bằng', icon: 'SolutionOutlined', component: './TH04_VanBang/index' },
+
+            { 
+                path: '/bai-thuc-hanh/th05', 
+                name: 'TH05 - Quản lý Câu lạc bộ', 
+                icon: 'TeamOutlined', 
+                component: './TH05_CLB/index' 
+            },
         ]
     },
     { path: '/products', name: 'Quản lý sản phẩm', icon: 'ShopOutlined', component: './products' },
