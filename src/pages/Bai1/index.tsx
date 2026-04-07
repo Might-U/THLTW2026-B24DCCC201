@@ -10,7 +10,6 @@ const GuessNumber: React.FC = () => {
   const [history, setHistory] = useState<number[]>([]);
   const [gameOver, setGameOver] = useState<boolean>(false);
 
-  // Khởi tạo số ngẫu nhiên khi vào trang
   useEffect(() => {
     resetGame();
   }, []);
@@ -26,7 +25,7 @@ const GuessNumber: React.FC = () => {
   const handleGuess = () => {
     const num = parseInt(guess);
     if (isNaN(num) || num < 1 || num > 100) {
-      message.warning('Vui lòng nhập số từ 1 đến 100!');
+      message.warning('Nhập số từ 1 đến 100!');
       return;
     }
 
