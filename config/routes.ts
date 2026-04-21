@@ -13,14 +13,12 @@
     component: './TrangChu',
     icon: 'HomeOutlined',
   },
-  
   { 
     path: '/ktgk', 
     name: 'Kiểm tra giữa kỳ', 
     icon: 'BookOutlined', 
     component: './KTGK_CourseManagement/index' 
   },
-
   {
     path: '/bai-thuc-hanh',
     name: 'Bài Thực Hành',
@@ -48,6 +46,18 @@
       { path: '/bai-thuc-hanh/th04', name: 'TH04 - Quản lý Văn bằng', icon: 'SolutionOutlined', component: './TH04_VanBang/index' },
       { path: '/bai-thuc-hanh/th05', name: 'TH05 - Quản lý Câu lạc bộ', icon: 'TeamOutlined', component: './TH05_CLB/index' },
       { path: '/bai-thuc-hanh/th06', name: 'TH06 - Kế hoạch Du lịch', icon: 'CompassOutlined', component: './TH06_TravelPlan/index' },
+      {
+        path: '/bai-thuc-hanh/th07',
+        name: 'TH07 - Blog Cá Nhân',
+        icon: 'ReadOutlined',
+        routes: [
+          { path: '/bai-thuc-hanh/th07', redirect: '/bai-thuc-hanh/th07/home' },
+          { path: '/bai-thuc-hanh/th07/home', name: 'Trang chủ Blog', component: './TH07_Blog/Home' },
+          { path: '/bai-thuc-hanh/th07/about', name: 'Giới thiệu', component: './TH07_Blog/About' },
+          { path: '/bai-thuc-hanh/th07/admin', name: 'Quản trị Blog', component: './TH07_Blog/Admin' },
+          { path: '/bai-thuc-hanh/th07/post/:id', name: 'Chi tiết bài viết', component: './TH07_Blog/PostDetail', hideInMenu: true },
+        ]
+      },
     ],
   },
   { path: '/products', name: 'Quản lý sản phẩm', icon: 'ShopOutlined', component: './products' },
