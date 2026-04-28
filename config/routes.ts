@@ -58,6 +58,19 @@
           { path: '/bai-thuc-hanh/th07/post/:id', name: 'Chi tiết bài viết', component: './TH07_Blog/PostDetail', hideInMenu: true },
         ]
       },
+      {
+        path: '/bai-thuc-hanh/th08',
+        name: 'TH08 - Sức Khỏe & Thể Dục',
+        icon: 'HeartOutlined',
+        routes: [
+          { path: '/bai-thuc-hanh/th08', redirect: '/bai-thuc-hanh/th08/dashboard' },
+          { path: '/bai-thuc-hanh/th08/dashboard', name: 'Dashboard', component: './TH08_HealthTracker/DashBoard' },
+          { path: '/bai-thuc-hanh/th08/workout', name: 'Nhật ký tập luyện', component: './TH08_HealthTracker/WorkoutLog' },
+          { path: '/bai-thuc-hanh/th08/health', name: 'Chỉ số sức khỏe', component: './TH08_HealthTracker/HealthStats' },
+          { path: '/bai-thuc-hanh/th08/goals', name: 'Quản lý mục tiêu', component: './TH08_HealthTracker/Goals' },
+          { path: '/bai-thuc-hanh/th08/library', name: 'Thư viện bài tập', component: './TH08_HealthTracker/Library' },
+        ]
+      },
     ],
   },
   { path: '/products', name: 'Quản lý sản phẩm', icon: 'ShopOutlined', component: './products' },
