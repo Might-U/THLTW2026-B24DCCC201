@@ -20,7 +20,6 @@ const HealthStats = () => {
   };
 
   const handleAdd = (values: any) => {
-    // BMI = Cân nặng (kg) / (Chiều cao (m) ^ 2)
     const heightInM = values.height / 100;
     const bmi = parseFloat((values.weight / (heightInM * heightInM)).toFixed(1));
     

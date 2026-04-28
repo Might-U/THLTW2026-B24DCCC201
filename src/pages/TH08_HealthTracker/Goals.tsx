@@ -77,7 +77,7 @@ const Goals = () => {
       <Drawer 
         title="Tạo mục tiêu" 
         width={360} 
-        visible={isDrawerOpen} // Đã sửa open thành visible cho v4
+        visible={isDrawerOpen}
         onClose={() => setIsDrawerOpen(false)}
       >
         <Form form={form} layout="vertical" onFinish={handleAdd}>
