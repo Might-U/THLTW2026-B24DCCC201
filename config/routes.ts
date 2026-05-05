@@ -71,6 +71,17 @@
           { path: '/bai-thuc-hanh/th08/library', name: 'Thư viện bài tập', component: './TH08_HealthTracker/Library' },
         ]
       },
+      {
+        path: '/bai-thuc-hanh/th09',
+        name: 'TH09 - Kanban Board',
+        icon: 'ProjectOutlined',
+        routes: [
+          { path: '/bai-thuc-hanh/th09', redirect: '/bai-thuc-hanh/th09/dashboard' },
+          { path: '/bai-thuc-hanh/th09/dashboard', name: 'Dashboard', component: './TH09_Kanban/Dashboard' },
+          { path: '/bai-thuc-hanh/th09/board', name: 'Kanban Board', component: './TH09_Kanban/KanbanBoard' },
+          { path: '/bai-thuc-hanh/th09/list', name: 'Danh sách Task', component: './TH09_Kanban/TaskList' },
+        ]
+      },
     ],
   },
   { path: '/products', name: 'Quản lý sản phẩm', icon: 'ShopOutlined', component: './products' },
